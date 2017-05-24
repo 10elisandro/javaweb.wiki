@@ -4,6 +4,7 @@
 * Maven Project.
 * Servlets.
 * JSPs.
+* CSS.
 * Apache Tomcat 7.
 * Banco de Dados PostgreSQL.
 * Testes automatizados JUnit.
