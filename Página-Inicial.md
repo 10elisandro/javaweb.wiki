@@ -2,8 +2,8 @@
 
 * CRUD de Produtos.
 * Maven Project.
-* Servlets.
-* JSPs.
+* Servlet.
+* JSP.
 * CSS.
 * Apache Tomcat 7.
 * Banco de Dados PostgreSQL.
